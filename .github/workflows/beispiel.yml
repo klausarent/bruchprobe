@@ -1,0 +1,31 @@
+name: Beispiel
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  beispiel:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [22, 24]
+    defaults:
+      run:
+        working-directory: beispiel
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm ci
+      - name: Sechs Tests des Moduls sind grün
+        run: node --import tsx --test "modul/*.test.ts"
+      - name: Alle zwölf Fehler sind belegt
+        run: |
+          for f in loesung/d*.ts; do
+            node --import tsx "$f" | grep -q "DEFEKT BELEGT" || { echo "kein Beleg: $f"; exit 1; }
+          done
+      - name: Nachzählung läuft
+        run: node --import tsx nachzaehlung/rabatt-gleitkomma.ts
