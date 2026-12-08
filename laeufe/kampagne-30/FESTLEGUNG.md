@@ -49,3 +49,11 @@ Privat ist alles, was eine Eingabe von außen auslösen kann und einen Dienst st
 |---|---|---|---|---|---|
 | 1 | qs | ljharb/qs | `43baea4655cb9b543fb1c5cc0db95cde42852140` | Tag v6.17.1, aktuell auf npm | G, Z |
 | 1 | js-yaml | nodeca/js-yaml | `69d0b56e18b9028b83a165016e6a91b7f2cb9488` | Tag 5.5.1, aktuell auf npm | F, R |
+| 2 | minimatch | isaacs/minimatch | `f3eda4b498b652494abf2630c1844378045c2373` | Tag v11.0.12, aktuell auf npm | G, F |
+| 2 | lru-cache | isaacs/node-lru-cache | `2056b03da35a12d3a234ce1984202de6e3cadbf3` | Tag v11.5.4, aktuell auf npm | Z, R |
+| 2 | path-to-regexp | pillarjs/path-to-regexp | `fa86f5718a587553ac87bf293ef553fc41b8c7c5` | Tag v9.0.1, aktuell auf npm | G, R |
+| 2 | cookie | jshttp/cookie | `a437ef03993af559900010f62c294647589c29db` | Tag v2.0.2, aktuell auf npm | Z, F |
+
+Ab Welle 2 laufen vier Bibliotheken gleichzeitig (16 Prüfer). Ab Welle 2 werden Fehler, wo das Repo Pull Requests annimmt, als Issue mit Pull Request (Test und Fix) gemeldet; Regel 5 gilt für Repos, die unaufgeforderte Pull Requests ausschließen.
+
+Hinweis zu Welle 1: Die Arbeitskopien von qs und js-yaml wurden unter Windows mit umgewandelten Zeilenenden (CRLF) ausgecheckt. Beide Testsuites liefen damit grün; jede Meldung wird vor dem Absenden auf dem unveränderten Stand nachgestellt.
