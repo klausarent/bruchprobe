@@ -57,3 +57,12 @@ Privat ist alles, was eine Eingabe von außen auslösen kann und einen Dienst st
 Ab Welle 2 laufen vier Bibliotheken gleichzeitig (16 Prüfer). Ab Welle 2 werden Fehler, wo das Repo Pull Requests annimmt, als Issue mit Pull Request (Test und Fix) gemeldet; Regel 5 gilt für Repos, die unaufgeforderte Pull Requests ausschließen.
 
 Hinweis zu Welle 1: Die Arbeitskopien von qs und js-yaml wurden unter Windows mit umgewandelten Zeilenenden (CRLF) ausgecheckt. Beide Testsuites liefen damit grün; jede Meldung wird vor dem Absenden auf dem unveränderten Stand nachgestellt.
+
+| Welle | Bibliothek | Repo | Commit | Stand | Rollen Gruppe A |
+|---|---|---|---|---|---|
+| 3 | json5 | json5/json5 | `c3a75242772a5026a49c4017a16d9b3543b62776` | Tag v2.2.3, aktuell auf npm | G, Z |
+| 3 | diff | kpdecker/jsdiff | `ed13aca03aa25735fafc0645d1185e7a1c68fd8c` | Tag v9.0.0, aktuell auf npm | F, R |
+| 3 | marked | markedjs/marked | `50de1c16520551875f8f17c5357bc395d5c0205c` | Tag v18.4.1, aktuell auf npm | G, F |
+| 3 | yargs-parser | yargs/yargs-parser | `553c808cb0a8730980cacd23b8b8e3038ab7c61f` | Tag yargs-parser-v22.0.0, aktuell auf npm | Z, R |
+
+Ausfall: yaml (eemeli/yaml) wird nicht geprüft. Seine Beitragsregeln verlangen, dass Issue- und PR-Texte nicht von einem Sprachmodell stammen. Ersatz nach der Reihenfolge oben: yargs-parser.
